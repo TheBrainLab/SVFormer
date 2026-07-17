@@ -13,7 +13,7 @@ Besides, you may follow the instructions in [DATASET.md](DATASET.md) to prepare 
 
 ### Pretrained models
 
-We release the checkpoints on Baidu Cloud: [ckpt (bv4p)](https://pan.baidu.com/s/1Inrw3lXmGShLMhgy0YeEnA)
+We release the checkpoints on Baidu Cloud: [ckpt (rjqm)](https://pan.baidu.com/s/1HrOZSK9lFWQ6eDwnB0OORg)
 
 Download them and place them in the corresponding [checkpoints](./exp/svformer_ucf101_scratch/checkpoints/) folder.
 
